@@ -1,2 +1,25 @@
-# password-strength-checker
-I developed a Password Strength Checker in Python using VS Code. The application evaluates passwords based on common security requirements such as length, uppercase and lowercase letters, numbers, and special characters. It provides a strength rating and recommendations for improvement.
+
+# Password Strength Checker
+
+A Python-based cybersecurity project that evaluates password strength.
+
+## Features
+
+- Length validation
+- Uppercase detection
+- Lowercase detection
+- Number detection
+- Special character detection
+- Strength classification
+- Improvement suggestions
+
+## Technologies Used
+
+- Python
+- VS Code
+
+## Concepts
+
+- Authentication
+- Password Security
+- Input Validation
